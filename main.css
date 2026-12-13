@@ -102,3 +102,22 @@ a:hover {
   opacity: 1;
   visibility: visible;
 }
+
+/* Repository menus in the navigation bar */
+.navbar {
+    z-index: 10; /* keep open menus above the centered page content */
+}
+
+.navbar .dropdown-toggle {
+    text-decoration: underline;
+}
+
+.navbar-collapse.show,
+.navbar-collapse.collapsing {
+    background-color: #ffffff;
+}
+
+.dropdown-menu {
+    max-height: 75vh;
+    overflow-y: auto;
+}
