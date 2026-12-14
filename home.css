@@ -67,16 +67,15 @@ h1 { margin: 14px 0 0; font-size: 2.6rem; font-weight: 300; }
   .field + .field { border-left: 0; border-top: 1px solid #bbb; }
 }
 
-/* Experience, skills and media */
+/* Skills and media */
 .block { border-top: 2px solid var(--red); padding-top: 16px; margin-top: 22px; }
 .fields { border-bottom: 0; margin-bottom: 0; }
 .block h2 { font-size: 1.15rem; font-weight: 600; margin-bottom: 12px; }
 .block h2 i { color: var(--red); margin-right: 4px; }
-.timeline, .media { list-style: none; text-align: left; margin: 0; padding: 0; }
-.timeline li, .media li { border-left: 3px solid var(--red); padding: 0 0 0 12px; margin-bottom: 14px; line-height: 1.4; }
-.timeline strong, .media a { display: block; font-weight: 600; }
-.timeline span, .media span { display: block; color: #555; font-size: .95rem; }
-.edu { text-align: left; }
+.media { list-style: none; text-align: left; margin: 0; padding: 0; }
+.media li { border-left: 3px solid var(--red); padding: 0 0 0 12px; margin-bottom: 14px; line-height: 1.4; }
+.media a { display: block; font-weight: 600; }
+.media span { display: block; color: #555; font-size: .95rem; }
 .chips { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 0; margin: 0; }
 .chips li { border: 1px solid #222; padding: 2px 10px; font-size: .95rem; background: #fff; }
 .contact { border-top: 2px solid var(--red); padding-top: 16px; margin-top: 22px; }
