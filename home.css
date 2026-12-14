@@ -1,0 +1,68 @@
+/* Original theme, refreshed: topo map, red frame, crosshair cursor */
+:root { --red: #b30000; --link: #1565c0; }
+
+* { cursor: crosshair; }
+
+body {
+  margin: 0;
+  background: url('topo3.png') repeat;
+  color: #1d1d1d;
+  font-family: 'Source Sans Pro', system-ui, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 300;
+  line-height: 1.6;
+}
+a { text-decoration: none; color: var(--link); }
+a:hover { color: #217ee7; text-decoration: underline; }
+
+.navbar { z-index: 10; position: relative; }
+.navbar .dropdown-toggle { text-decoration: underline; }
+.navbar-collapse.show, .navbar-collapse.collapsing { background: #fff; }
+.dropdown-menu { max-height: 75vh; overflow-y: auto; }
+
+#content { max-width: 620px; margin: 0 auto; padding: 24px 14px 48px; text-align: center; }
+
+/* Double-line border, like the neatline on a printed map */
+.neatline {
+  background: rgba(255, 255, 255, .88);
+  border: 1px solid #222;
+  outline: 3px solid #222;
+  outline-offset: 5px;
+  padding: 28px 22px 16px;
+  margin: 8px;
+}
+.photo { width: 214px; max-width: 70%; height: auto; border: 4px solid var(--red); }
+h1 { margin: 14px 0 0; font-size: 2.6rem; font-weight: 300; }
+.role {
+  color: var(--red);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin-bottom: 12px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 22px 0;
+  border-top: 2px solid var(--red);
+  border-bottom: 2px solid var(--red);
+}
+.field { padding: 14px 8px; }
+.field + .field { border-left: 1px solid #bbb; }
+.field h2 { font-size: 1.15rem; font-weight: 600; margin-bottom: 8px; }
+.field h2 i { color: var(--red); margin-right: 4px; }
+.field ul { list-style: none; padding: 0; margin: 0; }
+.field li { padding: 3px 0; line-height: 1.35; }
+
+.contact { overflow-wrap: anywhere; margin-bottom: 4px; }
+.icons { list-style: none; display: flex; justify-content: center; gap: 48px; padding: 0; margin: 10px 0; font-size: 2rem; }
+.icons a { color: #000; }
+.icons a:hover { color: var(--link); }
+
+@media (max-width: 480px) {
+  .role { font-size: .98rem; letter-spacing: .03em; white-space: nowrap; }
+  .neatline { padding-left: 14px; padding-right: 14px; }
+  .fields { grid-template-columns: 1fr; }
+  .field + .field { border-left: 0; border-top: 1px solid #bbb; }
+}

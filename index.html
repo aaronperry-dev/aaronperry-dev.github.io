@@ -59,7 +59,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js" integrity="sha384-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2" crossorigin="anonymous"></script>
     <!-- Include style sheets -->
-    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="home.css" />
     <!-- Fonts from Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -158,32 +158,41 @@
         </div>
       </div>
     </nav>
-    <section id="content" class="section">
-      <br><br><br><br>
-      <img id="halfsize" src="3SDhjO9Hh_sm.png"></img>
-      <h1>Aaron Perry</h1>
-      <p> I'm Aaron Perry, an American meteorologist formerly with NBC10 Boston and NECN. I'm also a Remote Sensing Engineer and Applications Developer, specializing in Geospatial Data Engineering. I'm always looking for ways to make data processing more efficient and accurate, using my skills to build tools that automate manual tasks. With geospatial data at my fingertips, I turn complex datasets into clear, actionable insights that make better decisions. <br>
-      </p>
-      <p>
-        <span class="hovertext" data-hover="Why isn't this email address hyperlinked?
-          This method provides a clear, accessible, and secure way for users to contact you, without the risks associated with hyperlinking."> Email: aaronperry917 [at] gmail [dot] com </a>
-        </span>
-      </p>
-      <!-- Icons -->
-      <ul class="icons">
-        <li>
-          <a href="https://github.com/aaronperry-dev" target="_blank" title="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.linkedin.com/in/aaronperry-0012d156/" target="_blank" title="LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
-        </li>
-      </ul>
-    </section>
+    <main id="content">
+      <div class="neatline">
+        <img class="photo" src="3SDhjO9Hh_sm.png" alt="Aaron Perry" width="238" height="238">
+        <h1>Aaron Perry</h1>
+        <p class="role">Meteorologist <span aria-hidden="true">&#8853;</span> GIS Developer</p>
+        <p>I'm Aaron Perry, an American meteorologist formerly with NBC10 Boston and NECN. I'm also a Remote Sensing Engineer, GIS Developer and Applications Developer, specializing in Geospatial Data Engineering.</p>
+        <p>I'm always looking for ways to make data processing more efficient and accurate, using my skills to build tools that automate manual tasks. With weather and geospatial data at my fingertips, I turn complex datasets into clear, actionable insights that support better decisions.</p>
+
+        <div class="fields">
+          <div class="field">
+            <h2><i class="fas fa-cloud-sun-rain" aria-hidden="true"></i> Meteorology</h2>
+            <ul>
+              <li><a href="/mesoscale-winter-wx-analysis/">Winter Weather Blender</a></li>
+              <li><a href="/hrrr-rrfs-sounding-viewer/">Sounding Blender</a></li>
+              <li><a href="/NWS-WFO-Snowfall-Error-Viewer/">Snowfall Forecast Error</a></li>
+              <li><a href="/new-england-blizzards/">Blizzard Atlas</a></li>
+            </ul>
+          </div>
+          <div class="field">
+            <h2><i class="fas fa-map-marked-alt" aria-hidden="true"></i> GIS &amp; Mapping</h2>
+            <ul>
+              <li><a href="/portfolio">GIS Portfolio</a></li>
+              <li><a href="/daylight-change-calculator-noram/">Daylight Change Explorer</a></li>
+              <li><a href="/Mount_Chocorua_View_Tamworth_NH/">Mount Chocorua Viewshed</a></li>
+              <li><a href="/sentinel2/">Sentinel-2 Comparison</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="contact">Email: aaronperry917 [at] gmail [dot] com</p>
+        <ul class="icons">
+          <li><a href="https://github.com/aaronperry-dev" target="_blank" rel="me noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/aaronperry-0012d156/" target="_blank" rel="me noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+        </ul>
+      </div>
+    </main>
   </body>
 </html>
-
-
